@@ -50,3 +50,11 @@ Run `npm run check`, `node --check app.js`, `node --check motion.js`, and `npm r
 The homepage includes a charcoal and mint visual identity, a falcon hero, three connected product frontiers, and a dedicated investor/strategic partner section. Founder contact links prepare an email; they do not submit a form or claim a booked meeting. Investment copy describes current work and discussion topics without inventing funding, customers, revenue, or commercial readiness.
 
 Validation: desktop and 375px-content-width browser previews, mobile navigation, product filtering/details, motion controls, content checks, and static production build. Existing product maturity labels remain visible. This presentation update does not change the operational readiness of linked products.
+
+## CHINGU (친구) — 2026-11-26
+
+The [CHINGU](https://github.com/hossain0707/Falvorn-CHINGU) project is included in the homepage product catalog, the 3D product selector, and the animated product artwork. Its static product detail page is generated automatically at `/products/chingu`. The detail panel and the standalone page link to the [interactive CHINGU preview](https://falvorn-chingu.vercel.app) and separately to the source repository.
+
+The interactive preview is **browser-local**, not hosted LLM inference; the independently runnable backend requires an explicitly configured local Ollama or compatible model. The new catalog entry does not change the maturity claims of other products.
+
+Verification: run `npm run check` and `npm run build`, then confirm the CHINGU card, accessible detail panel, interactive demo link, optional source link, mobile presentation, and `dist/products/chingu.html`.
