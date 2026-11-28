@@ -40,20 +40,44 @@ body{background:#080c12}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}.section{p
 /* Distinct visual languages: neural architecture and an abstract feather study. */
 .neural-universe{position:absolute;inset:0;perspective:1000px;transform:scale(calc(.8 + var(--travel)*.65)) rotate(calc(var(--travel)*8deg));pointer-events:none}.neural-core{position:absolute;top:35%;left:50%;transform:translate(-50%,-50%);height:160px;width:160px;border:1px solid #a6f4ff88;border-radius:40px;display:grid;place-content:center;text-align:center;color:#deffff;font-size:75px;background:radial-gradient(circle at 30% 20%,#6bcadf66,#0a1831);box-shadow:0 0 100px #32c9ea40,inset 0 0 35px #9fe9ff22}.neural-core span{font:8px monospace;letter-spacing:2px;display:block}.neural-ring{position:absolute;top:35%;left:50%;width:580px;height:320px;border:1px solid #73e9ff55;border-radius:50%;transform:translate(-50%,-50%) rotate(-25deg);box-shadow:0 0 28px #29d7ff0d}.nr-two{transform:translate(-50%,-50%) rotate(35deg);width:650px;height:360px;border-color:#b1a3ff55}.nr-three{transform:translate(-50%,-50%) rotate(85deg);width:480px;height:280px}.neural-node{position:absolute;font:10px monospace;letter-spacing:2px;padding:14px 21px;border:1px solid #7bd6ee66;background:#102438;border-radius:12px;box-shadow:0 0 35px #38d9fc20;color:#bceafa}.nn-one{top:18%;left:28%}.nn-two{top:19%;right:26%}.nn-three{top:48%;left:29%}.nn-four{top:46%;right:28%}.neural-floor{position:absolute;left:-20%;right:-20%;height:50%;bottom:0;background-image:linear-gradient(#4baad522 1px,transparent 1px),linear-gradient(90deg,#4baad522 1px,transparent 1px);background-size:60px 60px;transform:rotateX(65deg);mask-image:linear-gradient(transparent,#000)}.journey-orbit{top:53%;opacity:.7}.about-image{background:radial-gradient(ellipse at 65% 40%,#61735e44,transparent 65%),#121c18;min-height:640px;border:1px solid #8fa88f30}.feather-study{position:absolute;inset:0;transform:rotate(28deg)}.feather-spine{position:absolute;left:54%;top:12%;height:65%;width:2px;background:linear-gradient(transparent,#dbe5b9,#8da88e);box-shadow:0 0 30px #d1e5b655}.feather-blade{position:absolute;left:54%;top:calc(16% + var(--i)*4.5%);height:2px;width:calc(35px + var(--i)*12px);transform-origin:left;transform:rotate(-28deg);background:linear-gradient(90deg,#e1e9c7aa,#9ebf9b22);box-shadow:0 8px 0 #bccca610,0 16px 0 #bccca608}.feather-blade:nth-child(odd){transform:rotate(208deg);width:calc(35px + var(--i)*8px)}.fb-0{--i:0}.fb-1{--i:1}.fb-2{--i:2}.fb-3{--i:3}.fb-4{--i:4}.fb-5{--i:5}.fb-6{--i:6}.fb-7{--i:7}.fb-8{--i:8}.fb-9{--i:9}.fb-10{--i:10}.fb-11{--i:11}.feather-halo{position:absolute;inset:15% 10% 25%;border:1px solid #aabb8f20;border-radius:50%;transform:rotate(-28deg)}.brand-study-label{position:absolute;left:35px;bottom:90px;z-index:2}.brand-study-label small{font:8px monospace;letter-spacing:2px;color:#9daf99}.brand-study-label strong{display:block;font-size:38px;font-weight:400;line-height:1.1;letter-spacing:-1.5px;margin-top:18px;color:#e3eadb}.about-image>span{font-size:8px;color:#aaba9c}@media(max-width:720px){.neural-core{width:110px;height:110px;font-size:50px;border-radius:25px}.neural-core span{font-size:5px}.neural-ring{width:350px;height:230px}.nr-two{width:380px;height:220px}.nr-three{width:300px;height:200px}.neural-node{font-size:7px;padding:10px;letter-spacing:1px}.nn-one{left:8%;top:20%}.nn-two{right:8%;top:21%}.nn-three{left:10%;top:47%}.nn-four{right:9%;top:48%}.journey-orbit{display:none}.about-image{min-height:490px}.brand-study-label strong{font-size:33px}}@media(prefers-reduced-motion:reduce){.neural-universe{transform:none}}
 
-/* Other Ventures: a distinct navigation destination, not part of core product filtering. */
-.ventures-section{max-width:none;background:radial-gradient(ellipse at 83% 3%,rgba(103,153,190,.15),transparent 50%),linear-gradient(180deg,#0c151d,#0a1119);border-top:1px solid #accdd21b;border-bottom:1px solid #accdd21b}
-.ventures-shell{max-width:1267px;margin:0 auto}
-.ventures-head{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:7%;margin-bottom:32px}
-.ventures-head h2{font-size:clamp(38px,4.5vw,64px);line-height:1.08;letter-spacing:-.04em}
-.ventures-head h2 em{font-style:italic;color:#c1dfd6}
-.ventures-head>p{max-width:480px;color:#a5b9bc;font-size:14px;line-height:1.9}
-.ventures-bar{display:flex;justify-content:space-between;align-items:center;gap:15px;border-top:1px solid #94b4b433;border-bottom:1px solid #94b4b433;padding:15px 3px;margin-bottom:28px}
-.ventures-bar span{color:#94b6b5;font-size:10px;letter-spacing:1.5px}
-.ventures-bar a{color:#ddf1e8;font-size:12px}
-.ventures-bar a:hover{text-decoration:underline;text-underline-offset:4px}
-.ventures-grid .product-card{background:linear-gradient(140deg,#152129,#0b1520)!important;border-color:#9ac6bc29}
-.ventures-grid .product-card:hover{border-color:#a4d8d0}
-.ventures-grid .status{color:#bedfd5;border-color:#638e824d}
+/* Other Ventures — editorial layout: clean, restrained and distinct from flagship cards. */
+nav .nav-ventures{color:#a8c8c0}
+nav .nav-ventures:hover,nav .nav-ventures:focus-visible{color:#e4fff3}
+.ventures-section{max-width:none;background:linear-gradient(180deg,#0b1118 0%,#0c1519 52%,#0b1218 100%);border-top:1px solid #bbd5cf15;border-bottom:1px solid #bbd5cf18;padding-top:clamp(76px,8vw,125px);padding-bottom:clamp(76px,8vw,120px)}
+.ventures-shell{width:min(100%,1220px);margin-inline:auto}
+.ventures-topline{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:20px;border-bottom:1px solid #a9bfb82b;color:#91aaa5;font-size:10px;letter-spacing:1.6px;font-weight:600}
+.ventures-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:6%;align-items:end;margin:55px 0 58px}
+.ventures-head .eyebrow{margin-bottom:18px;font-size:10px;letter-spacing:2.2px;color:#b8d8ca}
+.ventures-head h2{font-size:clamp(44px,5.8vw,82px);letter-spacing:-.058em;line-height:1.06;font-weight:600;margin:0}
+.ventures-head h2 em{font-family:var(--serif);font-size:.96em;font-weight:400;color:#bedfd5}
+.ventures-intro{padding-bottom:4px}
+.ventures-intro>p{color:#a6b9b4;font-size:clamp(13px,1.12vw,15px);line-height:1.85;max-width:425px;margin:0 0 25px}
+.ventures-return{display:inline-flex;align-items:center;gap:18px;font-size:12px;color:#e0eee8;padding-bottom:6px;border-bottom:1px solid #8daea35e;transition:color .2s,border-color .2s}
+.ventures-return:hover{color:#fff;border-color:#e0eee8}
+.ventures-return span{color:#a4d3be}
+.ventures-list{border-top:1px solid #b9d0c42c}
+.venture-entry{display:grid;grid-template-columns:72px minmax(0,1fr) 220px;gap:32px;align-items:center;position:relative;padding:42px 12px 43px 0;border-bottom:1px solid #b9d0c42c;transition:background .24s ease,padding-left .24s ease}
+.venture-entry:hover{background:#bde9df08;padding-left:12px}
+.venture-entry::before{content:'';position:absolute;left:0;top:18px;bottom:18px;width:2px;background:#b4d7c9;opacity:0;transition:opacity .24s}
+.venture-entry:hover::before{opacity:.7}
+.venture-identity{align-self:start;display:flex;flex-direction:column;gap:28px;align-items:flex-start;padding-top:5px}
+.venture-number{font-size:11px;letter-spacing:1.2px;color:#829b94;font-variant-numeric:tabular-nums}
+.venture-symbol{display:grid;place-items:center;width:44px;height:44px;border:1px solid #a3bdaf3e;border-radius:12px;background:#b4d6c70a;font-size:23px;color:#d3eadf}
+.venture-description{min-width:0}
+.venture-meta{font-size:10px;line-height:1.4;letter-spacing:1px;color:#94b4a9;margin:0 0 13px;text-transform:uppercase}
+.venture-meta span{margin:0 8px;color:#536b65}
+.venture-description h3{font-size:clamp(24px,2.2vw,31px);font-weight:600;letter-spacing:-.038em;line-height:1.24;margin:0 0 11px}
+.venture-description h3 a{color:#ecf6f1;text-decoration:none}
+.venture-description h3 a:hover{text-decoration:underline;text-decoration-color:#9cc8b5;text-underline-offset:5px}
+.venture-summary{max-width:580px;font-size:13px;line-height:1.85;color:#a4b5b1;margin:0}
+.venture-side{display:flex;flex-direction:column;align-items:flex-start;gap:18px;justify-self:end;min-width:200px}
+.venture-tagline{font-size:12px;line-height:1.6;color:#bfd0c9;margin:0}
+.venture-link{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-height:42px;padding:10px 16px;border:1px solid #829c916b;border-radius:999px;background:transparent;color:#e1f2e9;font-size:11px;font-weight:600;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.venture-link:hover{background:#b1d7c517;border-color:#c0e1d2;transform:translateY(-1px)}
+.venture-link span{color:#b7ddc9;font-size:14px}
+.venture-link:focus-visible,.ventures-return:focus-visible,.venture-description h3 a:focus-visible{outline:2px solid #d1f4e3;outline-offset:4px}
+.ventures-footnote{max-width:750px;margin:26px 0 0;font-size:11px;line-height:1.75;color:#7f9991}
 #ventures{scroll-margin-top:78px}
-@media(max-width:1050px){.ventures-head{grid-template-columns:1fr 1fr;gap:5%}.header nav{gap:14px;font-size:11px}}
-@media(max-width:720px){.ventures-head{grid-template-columns:1fr;gap:12px}.ventures-head>p{font-size:13px}.ventures-bar{align-items:flex-start;flex-direction:column;gap:5px}.ventures-grid{grid-template-columns:1fr}.ventures-grid .product-card{min-height:390px}}
+@media(max-width:1050px){.ventures-head{gap:30px}.venture-entry{grid-template-columns:56px minmax(0,1fr) 182px;gap:19px}.venture-side{min-width:0}.venture-symbol{width:40px;height:40px}.header nav{gap:14px}}
+@media(max-width:720px){.ventures-section{padding:68px 6% 72px}.ventures-topline{font-size:8px;letter-spacing:1.1px;gap:10px}.ventures-head{grid-template-columns:1fr;gap:22px;margin:38px 0 40px}.ventures-head h2{font-size:clamp(41px,11vw,60px)}.ventures-intro>p{font-size:13px;margin-bottom:17px}.venture-entry{grid-template-columns:46px minmax(0,1fr);gap:14px;padding:29px 0 30px}.venture-entry:hover{padding-left:0;background:transparent}.venture-entry::before{display:none}.venture-identity{gap:15px}.venture-symbol{height:35px;width:35px;font-size:20px;border-radius:9px}.venture-meta{font-size:9px;letter-spacing:.6px;margin-bottom:9px}.venture-meta span{margin:0 5px}.venture-description h3{font-size:23px;margin-bottom:9px}.venture-summary{font-size:12px;line-height:1.8}.venture-side{grid-column:2;justify-self:start;gap:14px;align-items:flex-start;margin-top:1px}.venture-tagline{font-size:11px}.venture-link{padding:9px 14px;min-height:40px}.ventures-footnote{font-size:10px}.header nav .nav-ventures{color:#c3dfd2}}
+@media(prefers-reduced-motion:reduce){.venture-entry,.venture-link,.ventures-return{transition:none!important}.venture-link:hover{transform:none}}

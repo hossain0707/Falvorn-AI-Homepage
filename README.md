@@ -66,3 +66,9 @@ The homepage preserves **all 17 projects** but places **Multi-Agent Intelligence
 The separate portfolio is maintained by the `section: "ventures"` field on those three entries in `content/products.json`. The static builder prerenders both product grids, and client-side filtering remains scoped to the core catalog. The shared card styling, motion system and detail overlay apply to both sections.
 
 `npm run build` runs `npm run check` first. In CI / Vercel, verify the new section, desktop/mobile navigation, all three cards and detail routes, while preserving the original product demos and maturity disclaimers. CBDs does not have a verified standalone public download; the website preserves its existing local-workflow preview only.
+
+### Other Ventures editorial redesign — 2026-11-28
+
+The section now uses a restrained editorial list instead of reusing the dense flagship product-card visuals. It retains all three ventures, current status labels, direct detail-page links and the accessible on-page detail overlay. The layout has responsive mobile stacking, keyboard focus outlines, reduced-motion support, subtle hover behavior and fewer decorative effects. Both client-side rendering and static build prerendering use the same structure.
+
+Run `npm run build` (includes the catalog checks) and inspect `/#ventures` at desktop/tablet/mobile sizes. No product was renamed, deleted, or reclassified.
