@@ -252,7 +252,8 @@
     "status": "Pilot application",
     "icon": "◎",
     "demo": "https://chotpot.vercel.app",
-    "note": "Pilot experience. Payment and operational availability depend on the application configuration."
+    "note": "Pilot experience. Payment and operational availability depend on the application configuration.",
+    "section": "ventures"
   },
   {
     "id": "multiagent",
@@ -269,7 +270,8 @@
     "status": "Architecture demo",
     "icon": "⋈",
     "demo": "https://hossain0707.github.io/Autonomous-Multi-Agent-Intelligence-System/",
-    "note": "The public demo visualizes architecture; the executable backend is separately hosted or run locally."
+    "note": "The public demo visualizes architecture; the executable backend is separately hosted or run locally.",
+    "section": "ventures"
   },
   {
     "id": "cbds",
@@ -286,7 +288,8 @@
     "status": "Desktop application",
     "icon": "▦",
     "demo": "cbds",
-    "note": "Product overview. Desktop access is available by arrangement."
+    "note": "Product overview. Desktop access is available by arrangement.",
+    "section": "ventures"
   },
   {
     "id": "recovery",

@@ -58,3 +58,11 @@ The [CHINGU](https://github.com/hossain0707/Falvorn-CHINGU) project is included 
 The interactive preview is **browser-local**, not hosted LLM inference; the independently runnable backend requires an explicitly configured local Ollama or compatible model. The new catalog entry does not change the maturity claims of other products.
 
 Verification: run `npm run check` and `npm run build`, then confirm the CHINGU card, accessible detail panel, interactive demo link, optional source link, mobile presentation, and `dist/products/chingu.html`.
+
+## Other Ventures — 2026-11-28
+
+The homepage preserves **all 17 projects** but places **Multi-Agent Intelligence**, **Chotpot**, and **CBDs Business Suite** in a distinct **Other Ventures** navigation destination (`/#ventures`). The core Products catalog and 3D product explorer display the remaining 14 projects. Nothing was deleted from GitHub and the original product detail pages remain reachable.
+
+The separate portfolio is maintained by the `section: "ventures"` field on those three entries in `content/products.json`. The static builder prerenders both product grids, and client-side filtering remains scoped to the core catalog. The shared card styling, motion system and detail overlay apply to both sections.
+
+`npm run build` runs `npm run check` first. In CI / Vercel, verify the new section, desktop/mobile navigation, all three cards and detail routes, while preserving the original product demos and maturity disclaimers. CBDs does not have a verified standalone public download; the website preserves its existing local-workflow preview only.

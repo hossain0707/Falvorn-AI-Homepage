@@ -1,1 +1,12 @@
-{"name":"falvorn-ai-homepage","version":"1.0.0","private":true,"scripts":{"build":"node scripts/build.mjs","check":"node scripts/check.mjs"},"engines":{"node":">=20"}}
+{
+  "name": "falvorn-ai-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run check && node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
