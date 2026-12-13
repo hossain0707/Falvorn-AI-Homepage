@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chingu",
+    "name": "AI CHINGU",
+    "title": "Intelligence that works with you.",
+    "duration": "02:41",
+    "file": "AI_CHINGU_Complete_Product_Film.mp4",
+    "bytes": 9027859,
+    "sha": "93f63172694843b0c14f36fa679e9912c87a0065",
+    "desc": "Everyday assistance, six specialist profiles, practical workflows and local AI architecture.",
+    "note": "Illustrative product walkthrough",
+    "url": "https://falvorn-chingu.vercel.app",
+    "cta": "Try AI CHINGU",
+    "required": true
+  },
+  {
+    "id": "spydr",
+    "name": "SPYDR CEO",
+    "title": "One intelligence. An entire AI workforce.",
+    "duration": "03:45",
+    "file": "SPYDR_CEO_Enterprise_Product_Film.mp4",
+    "bytes": 10262289,
+    "sha": "7212f7d935004dccc380a84eebfa2003d6917101",
+    "desc": "Business missions, dynamic specialist delegation, agent consultation, quality review and future communications.",
+    "note": "Current capabilities and under-development vision",
+    "url": "https://falvorn-spydr-ceo.vercel.app/",
+    "cta": "Explore SPYDR CEO",
+    "required": false
+  }
+]
