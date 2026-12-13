@@ -341,3 +341,32 @@ nav .nav-ventures:hover,nav .nav-ventures:focus-visible{color:#e4fff3}
 @supports(animation-timeline:view()){#opportunity .opp-card{animation:opp-reveal .7s both;animation-timeline:view();animation-range:entry 0% entry 18%}@keyframes opp-reveal{from{opacity:.5;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}}
 @media(prefers-reduced-motion:reduce){#opportunity .opp-card,#opportunity .opp-art img,#opportunity .opp-expand summary>span{animation:none!important;transition:none!important;transform:none!important}}
 .motion-paused #opportunity .opp-card,.motion-paused #opportunity .opp-art img{animation:none!important;transition:none!important;transform:none!important}
+
+/* Opportunity — dark product-film showcase. Only this section is affected. */
+#opportunity.opportunity-v2{background:radial-gradient(ellipse at 75% 20%,#19382e40,transparent 55%),#0b1119;color:#e7eff4}
+#opportunity.opportunity-v2::before,#opportunity.opportunity-v2::after{display:none}
+#opportunity .opp-eyebrow{color:#a6ebd3}#opportunity .opp-eyebrow>span{background:#a6ebd3}
+#opportunity .opp-heading h2{font-family:inherit;color:#edf3f8;font-size:clamp(36px,4.1vw,60px);font-weight:500}
+#opportunity .opp-heading h2>span{color:#a6c8c0}#opportunity .opp-heading>p{color:#acbdca;border-color:#779c953b}
+#opportunity .opp-film{border:1px solid #8cbab340;border-radius:22px;padding:clamp(16px,2.5vw,32px);background:linear-gradient(145deg,#14242c,#101923);margin-bottom:28px}
+#opportunity .opp-film-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:10px monospace;letter-spacing:1px;color:#a6ebd3}
+#opportunity .opp-film-duration{color:#9cb5c2}
+#opportunity .opp-film-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:18px 0 23px}
+#opportunity .opp-film-heading h3{font-size:clamp(25px,3vw,42px);font-weight:500;letter-spacing:-.04em;line-height:1.15;margin:0 0 8px;color:#edf3f8}
+#opportunity .opp-film-heading p{font-size:13px;line-height:1.6;color:#b0c2ce;margin:0}
+#opportunity .opp-film-launch{display:inline-flex;align-items:center;gap:15px;flex-shrink:0;min-height:42px;padding:10px 15px;border:1px solid #a6ebd366;border-radius:9px;text-decoration:none;color:#a6ebd3;font-size:12px;font-weight:600}
+#opportunity .opp-film-launch:hover{background:#a6ebd3;color:#10201c}
+#opportunity .opp-film-player{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:700px;object-fit:contain;background:#080e16;border:1px solid #9dc5bd26;border-radius:12px}
+#opportunity .opp-film-caption{display:flex;justify-content:space-between;gap:16px;margin-top:13px;font-size:11px;color:#9cb1c0;line-height:1.6}
+#opportunity .opp-card{background:#111c27;border-color:#9bc1bd26;box-shadow:none;animation:none}
+#opportunity .opp-body{padding:19px 18px 16px}
+#opportunity .opp-number{border:0;padding:0;color:#a6ebd3}
+#opportunity .opp-body h3{font-family:inherit;color:#e4eef4;font-size:clamp(20px,1.9vw,26px);min-height:2.18em}
+#opportunity .opp-summary,#opportunity .opp-details p{color:#a9bdca}
+#opportunity .opp-chip{background:#1a3037;border-color:#a6ebd326;color:#c4e7dc}
+#opportunity .opp-chip-glyph{color:#a6ebd3}#opportunity .opp-chip:hover{background:#28463e}
+#opportunity .opp-expand,#opportunity .opp-detail-link,#opportunity .opp-footer{border-color:#9bc1bd30}
+#opportunity .opp-expand summary,#opportunity .opp-detail-link,#opportunity .opp-footer>a,#opportunity .opp-footer>span,#opportunity .opp-footer>p{color:#b4dbce}
+#opportunity .opp-expand summary:hover{color:#e7fff4}
+#opportunity .opp-footer>p{font-family:inherit}
+@media(max-width:720px){#opportunity .opp-film-heading,#opportunity .opp-film-caption{flex-direction:column;align-items:flex-start;gap:12px}#opportunity .opp-film{border-radius:15px}#opportunity .opp-body h3{min-height:0}}
