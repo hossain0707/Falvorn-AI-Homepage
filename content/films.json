@@ -11,7 +11,8 @@
     "note": "Illustrative product walkthrough",
     "url": "https://falvorn-chingu.vercel.app",
     "cta": "Try AI CHINGU",
-    "required": true
+    "required": true,
+    "tone": "emerald"
   },
   {
     "id": "spydr",
@@ -25,6 +26,7 @@
     "note": "Current capabilities and under-development vision",
     "url": "https://falvorn-spydr-ceo.vercel.app/",
     "cta": "Explore SPYDR CEO",
-    "required": true
+    "required": true,
+    "tone": "indigo"
   }
 ]

@@ -397,3 +397,21 @@ nav .nav-ventures:hover,nav .nav-ventures:focus-visible{color:#e4fff3}
 #opportunity .film-tile-footer>a:hover{text-decoration:underline}
 #opportunity .film-fullscreen:focus-visible{outline:2px solid #a6ebd3;outline-offset:3px}
 @media(max-width:760px){#opportunity .film-gallery-grid{grid-template-columns:1fr;gap:15px}#opportunity .film-gallery-heading{align-items:start;flex-direction:column;gap:10px}#opportunity .film-tile{padding:12px}#opportunity .film-tile-footer{flex-wrap:wrap}#opportunity .film-tile-footer>span{max-width:100%}}
+
+/* Film gallery: individual product identities on the common Falvorn dark base. */
+#opportunity .film-tile{--film-accent:#a6ebd3;--film-accent-2:#54c9a0;--film-tint:#183d36;--film-base:#101f26;background:radial-gradient(ellipse at 0 0,color-mix(in srgb,var(--film-tint) 80%,transparent),transparent 72%),linear-gradient(145deg,var(--film-base),#101923 85%);border-color:color-mix(in srgb,var(--film-accent) 42%,#15202c);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--film-accent) 30%,transparent),0 8px 28px color-mix(in srgb,var(--film-accent-2) 8%,transparent)}
+#opportunity .film-tile[data-film-tone=emerald]{--film-accent:#a6ebd3;--film-accent-2:#54c9a0;--film-tint:#204d3f;--film-base:#102923}
+#opportunity .film-tile[data-film-tone=indigo]{--film-accent:#a4dfff;--film-accent-2:#b2a0ff;--film-tint:#373764;--film-base:#17233d}
+#opportunity .film-tile[data-film-tone=amber]{--film-accent:#f0cf93;--film-accent-2:#c58b46;--film-tint:#4a3925;--film-base:#28251e}
+#opportunity .film-tile[data-film-tone=ocean]{--film-accent:#9bbfff;--film-accent-2:#72a2ef;--film-tint:#233d62;--film-base:#17263a}
+#opportunity .film-tile[data-film-tone=rose]{--film-accent:#f4b7d1;--film-accent-2:#d98aae;--film-tint:#4a2d42;--film-base:#2b1e2b}
+#opportunity .film-tile[data-film-tone=orchid]{--film-accent:#d8c3ff;--film-accent-2:#a88be6;--film-tint:#3e3056;--film-base:#271f39}
+#opportunity .film-tile-top{color:var(--film-accent)}
+#opportunity .film-screen{border-color:color-mix(in srgb,var(--film-accent) 28%,#101923)}
+#opportunity .film-tile-body h3{color:var(--film-accent)}
+#opportunity .film-tagline{color:color-mix(in srgb,var(--film-accent) 83%,#edf3f8)}
+#opportunity .film-tile-footer{border-color:color-mix(in srgb,var(--film-accent) 18%,transparent)}
+#opportunity .film-tile-footer>a{color:var(--film-accent)}
+#opportunity .film-fullscreen{color:var(--film-accent);border-color:color-mix(in srgb,var(--film-accent) 65%,#101923)}
+#opportunity .film-fullscreen:hover{background:var(--film-tint);border-color:var(--film-accent)}
+#opportunity .film-fullscreen:focus-visible{outline-color:var(--film-accent)}

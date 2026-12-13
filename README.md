@@ -122,3 +122,7 @@ The existing Opportunity film area is replaced by a responsive two-column galler
 ### Gallery asset verification — 2026-12-13
 
 Owner uploaded the approved SPYDR CEO film. Its Git blob SHA and byte count match the approved metadata. Both current films are now required build assets; a missing or mismatched file fails validation instead of silently dropping an approved film. Future optional films can still be configured independently. No changes to other homepage sections.
+
+### Continuous product films and distinct identities — 2026-12-13
+
+Replaces the earlier mutually exclusive playback rule. All gallery films, including future additions, render with native autoplay, loop, muted, playsinline and independent controls. There is no cross-player pause or scroll-based interruption, and user pauses are not forcibly resumed. Device reduced-motion preference disables automatic playback; browser power-saving/autoplay restrictions may still apply. AI CHINGU has a dark emerald/mint treatment; SPYDR CEO has a deep indigo/cyan/violet treatment. Future films can specify a tone in content/films.json (emerald, indigo, amber, ocean, rose, orchid), or inherit a palette entry by position. Both approved MP4 hashes remain unchanged. Checks cover three independent mock players, future rendering, themes and accessibility. Other homepage sections remain unchanged.
