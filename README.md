@@ -86,3 +86,7 @@ The carousel is curated separately in `content/showcase.json`; the existing fift
 ### SPYDR experience chooser — 2026-12-13
 
 Both the featured carousel and regular SPYDR product links now open https://falvorn-spydr-ceo.vercel.app/ instead of bypassing the landing page. The existing SPYDR site offers Simulation Showcase and Real Product Workspace. The homepage labels the action Choose experience. The other eleven showcase entries, artwork, carousel controls and catalog counts are unchanged. The chooser options are documented in the SPYDR production source; anonymous end-to-end interaction is not verified by the build alone.
+
+### AgentVerse entry link — 2026-12-13
+
+The public AgentVerse product dialog, standalone product page, curated carousel and any homepage shortcut now link to https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/ instead of directly entering the workspace. All other product URLs, logos and catalog entries remain unchanged.

@@ -21,3 +21,6 @@ assert.equal(new Set(showcase.map(p=>p.logo)).size,12,'Every demo needs its own 
 for(const p of showcase){assert.ok(p.name&&p.status&&p.accent);const u=new URL(p.demo);assert.equal(u.protocol,'https:');assert.notEqual(u.hostname,'github.com');assert.ok(!['chotpot','cbds','multiagent'].includes(p.id));assert.match(p.logo,/^\/assets\/logos\/[a-z]+\.svg$/);const logo=await readFile('.'+p.logo,'utf8');assert.ok(logo.startsWith('<svg ')&&logo.includes('</svg>'));const existing=products.find(x=>x.id===p.id);if(existing){assert.equal(existing.demo,p.demo);assert.equal(existing.name,p.name)}}
 const builder=await readFile('scripts/build.mjs','utf8');assert.ok(builder.includes('content/showcase.json')&&builder.includes('data-demo-id')&&builder.includes('noopener noreferrer'),'Prerendered direct demo links required');
 console.log('Validated 12 curated demos with unique vector marks and direct HTTPS links.');
+
+assert.equal(products.find(p=>p.id==='agentverse')?.demo,'https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/','AgentVerse opens the main landing page');
+assert.ok(!html.includes('https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/workspace.html'),'No AgentVerse homepage shortcut should bypass the landing page');
