@@ -72,3 +72,7 @@ The separate portfolio is maintained by the `section: "ventures"` field on those
 The section now uses a restrained editorial list instead of reusing the dense flagship product-card visuals. It retains all three ventures, current status labels, direct detail-page links and the accessible on-page detail overlay. The layout has responsive mobile stacking, keyboard focus outlines, reduced-motion support, subtle hover behavior and fewer decorative effects. Both client-side rendering and static build prerendering use the same structure.
 
 Run `npm run build` (includes the catalog checks) and inspect `/#ventures` at desktop/tablet/mobile sizes. No product was renamed, deleted, or reclassified.
+
+## Public portfolio update — 2026-12-13
+
+The public catalog contains 15 projects (14 core, one Other Ventures entry: Multi-Agent Intelligence). Chotpot and CBDs Business Suite are excluded from the homepage only. Their independent source repositories and deployments are untouched. Product source repository buttons are removed from public product dialogs and static detail pages; public application and demo URLs (including GitHub Pages websites) are retained. SPYDR points to its documented hosted workspace at https://falvorn-spydr-ceo.vercel.app/workspace.html. Hosted model execution and anonymous access are not established by deployment readiness alone. The editorial publishing workflow is unchanged.

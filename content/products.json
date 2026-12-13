@@ -33,7 +33,6 @@
     "icon": "✦",
     "accent": "mint",
     "demo": "https://falvorn-chingu.vercel.app",
-    "repo": "https://github.com/hossain0707/Falvorn-CHINGU",
     "note": "The public interactive demo processes sample workflows in your browser; it does not run hosted LLM inference or take external actions. The independently runnable Python backend supports local Ollama and SQLite. Enterprise SSO, multi-tenant SaaS and external integrations are not available.",
     "workflow": [
       "Choose one of six CHINGU specialists",
@@ -48,23 +47,23 @@
     "name": "SPYDR CEO",
     "category": "Agents & automation",
     "tagline": "One goal. An accountable workforce.",
-    "description": "A local-first AI CEO command center. SPYDR Core turns your goals into structured plans, coordinates seven agent roles, and keeps approvals, deliverables, usage and audit history in one owner-controlled workspace.",
+    "description": "An AI CEO command center for strategic goals, specialist task delegation, human approvals and reviewable deliverables.",
     "features": [
-      "Seven specialized agent roles",
-      "Human-approved plans and task runs",
-      "Model-backed text and Markdown deliverables",
-      "Local SQLite history and budget checks"
+      "Strategic goal planning and specialist coordination",
+      "Human-reviewed approvals and task workflows",
+      "Model-backed deliverables in configured workspaces",
+      "Workspace activity and execution history"
     ],
-    "status": "Self-hosted preview",
+    "status": "Public workspace preview",
     "icon": "✳",
-    "demo": "spydr",
-    "note": "Runs locally or in Docker. Model-backed planning and task execution require a configured AI provider. The owner approves plans and explicitly starts tasks. No public hosted demo or autonomous external actions are available.",
+    "demo": "https://falvorn-spydr-ceo.vercel.app/workspace.html",
+    "note": "The hosted SPYDR workspace is a public preview. Model execution, permissions and quotas depend on workspace configuration. Some workflows require sign-in. Production reliability and live fallback testing remain in progress.",
     "workflow": [
-      "Define a goal in the SPYDR Command Center",
-      "Let SPYDR Core draft a plan, or create one manually",
-      "Review and approve the plan before assigning work",
-      "Explicitly run tasks with the configured AI model",
-      "Review saved deliverables, usage estimates and audit history"
+      "Open the SPYDR workspace",
+      "Define a strategic goal",
+      "Review the plan and approval requirements",
+      "Run available specialist tasks within workspace permissions",
+      "Review deliverables and activity"
     ]
   },
   {
@@ -238,24 +237,6 @@
     "note": "Interactive hardware workflow illustration. A compatible physical device and local software are required."
   },
   {
-    "id": "chotpot",
-    "name": "Chotpot",
-    "category": "Applied intelligence",
-    "tagline": "Everyday services, connected.",
-    "description": "A Bangladesh-focused marketplace bringing food, retail, appointments and education into one multi-role application.",
-    "features": [
-      "Delivery & retail",
-      "Service appointments",
-      "Vendor & rider workspaces",
-      "Education workflows"
-    ],
-    "status": "Pilot application",
-    "icon": "◎",
-    "demo": "https://chotpot.vercel.app",
-    "note": "Pilot experience. Payment and operational availability depend on the application configuration.",
-    "section": "ventures"
-  },
-  {
     "id": "multiagent",
     "name": "Multi-Agent Intelligence",
     "category": "Agents & automation",
@@ -271,24 +252,6 @@
     "icon": "⋈",
     "demo": "https://hossain0707.github.io/Autonomous-Multi-Agent-Intelligence-System/",
     "note": "The public demo visualizes architecture; the executable backend is separately hosted or run locally.",
-    "section": "ventures"
-  },
-  {
-    "id": "cbds",
-    "name": "CBDs Business Suite",
-    "category": "Applied intelligence",
-    "tagline": "From sourcing to profitability.",
-    "description": "A Windows business workspace for product sourcing, inventory, shipment costing, partner expenses and profitability management.",
-    "features": [
-      "Inventory & SKUs",
-      "Landed-cost calculations",
-      "Shipment management",
-      "Business reporting"
-    ],
-    "status": "Desktop application",
-    "icon": "▦",
-    "demo": "cbds",
-    "note": "Product overview. Desktop access is available by arrangement.",
     "section": "ventures"
   },
   {
