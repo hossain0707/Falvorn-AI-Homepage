@@ -90,3 +90,7 @@ Both the featured carousel and regular SPYDR product links now open https://falv
 ### AgentVerse entry link — 2026-12-13
 
 The public AgentVerse product dialog, standalone product page, curated carousel and any homepage shortcut now link to https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/ instead of directly entering the workspace. All other product URLs, logos and catalog entries remain unchanged.
+
+## Six intelligence dimensions — 2026-12-13
+
+Rebuilt the existing Intelligence takes shape section as six distinct vector environments with four-step, deterministic browser-local example missions: Agentic, Autonomous Workforce, Private, Knowledge, Real-World and Trusted Intelligence. Includes run/pause/resume/replay, next, reset, status and progress, direct links resolved from the current catalog/showcase, sticky desktop scroll selection and compact-device tabs. Automatic playback stops when offscreen, hidden, globally paused or reduced-motion is requested; manual stepping remains available. The first illustration and links are prerendered. No external model calls, real approvals, sensors, or fabricated live telemetry. Original SVG scene artwork is implemented in cinema-art.mjs and scene data in content/cinema-scenes.mjs. Existing carousel, product counts and URLs remain unchanged. Build checks validate scene order, stage coverage, linked destinations, module syntax and state boundaries. Real browser/device acceptance is separate from build validation.

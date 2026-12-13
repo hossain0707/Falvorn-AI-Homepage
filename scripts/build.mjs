@@ -1,11 +1,13 @@
+import {renderArt} from '../cinema-art.mjs';
 import {mkdir,copyFile,cp,rm,readFile,writeFile} from 'node:fs/promises';
 await rm('dist',{recursive:true,force:true});await mkdir('dist',{recursive:true});
-for(const f of ['styles.css','app.js','motion.js','spatial.js','journey.js','favicon.svg','robots.txt','sitemap.xml'])await copyFile(f,'dist/'+f);
+for(const f of ['styles.css','app.js','motion.js','spatial.js','journey.js','cinema.mjs','cinema-art.mjs','favicon.svg','robots.txt','sitemap.xml'])await copyFile(f,'dist/'+f);
 for(const d of ['assets','content'])await cp(d,'dist/'+d,{recursive:true});
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const products=JSON.parse(await readFile('content/products.json','utf8'));
 const posts=JSON.parse(await readFile('content/posts.json','utf8'));
 let html=await readFile('index.html','utf8');
+html=html.replace('<!-- CINEMA_ART -->',renderArt('agentic'));
 const showcase=JSON.parse(await readFile('content/showcase.json','utf8'));
 const demoCards=showcase.map(p=>`<a class="spatial-card showcase-card" data-accent="${escape(p.accent)}" data-demo-id="${escape(p.id)}" href="${escape(p.demo)}" target="_blank" rel="noopener noreferrer" aria-label="Launch ${escape(p.name)} demo in a new tab"><span class="showcase-logo"><img src="${escape(p.logo)}" width="76" height="76" alt="" draggable="false"></span><strong>${escape(p.name)}</strong><small>${escape(p.status)}</small><span class="showcase-cta">${p.id==='spydr'?'Choose experience':'Launch demo'} <span aria-hidden="true">↗</span></span></a>`).join('');
 html=html.replace('<div class="spatial-ring"></div>',`<div class="spatial-ring">${demoCards}</div>`);

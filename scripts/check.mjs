@@ -24,3 +24,14 @@ console.log('Validated 12 curated demos with unique vector marks and direct HTTP
 
 assert.equal(products.find(p=>p.id==='agentverse')?.demo,'https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/','AgentVerse opens the main landing page');
 assert.ok(!html.includes('https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/workspace.html'),'No AgentVerse homepage shortcut should bypass the landing page');
+
+const {scenes,nextPhase,sceneForProgress}=await import('../content/cinema-scenes.mjs');
+const {renderArt}=await import('../cinema-art.mjs');
+assert.deepEqual(scenes.map(s=>s.id),['agentic','workforce','private','knowledge','applied','trusted']);
+assert.equal(new Set(scenes.map(s=>renderArt(s.id))).size,6,'Distinct scene artwork');
+const catalog=new Map([...products,...showcase].map(p=>[p.id,p]));
+for(const s of scenes){assert.equal(s.steps.length,4);assert.ok(s.mission&&s.title.length===2&&s.links.length);const art=renderArt(s.id);assert.ok(art.startsWith('<svg'));for(let i=1;i<=4;i++)assert.ok(art.includes('data-phase="'+i+'"'),s.id+' phase '+i);for(const link of s.links){const p=catalog.get(link.id);assert.ok(p);assert.equal(link.href,p.demo.startsWith('https://')?p.demo:'/products/'+p.id);assert.equal(link.external,p.demo.startsWith('https://'));}let phase=0;for(let i=0;i<6;i++)phase=nextPhase(phase,4);assert.equal(phase,4);}
+for(let i=0;i<6;i++)assert.equal(sceneForProgress((i+.5)/6,6),i);assert.equal(sceneForProgress(1,6),5);
+assert.equal((html.match(/data-scene="[0-5]"/g)||[]).length,6);for(const id of ['cinema-play','cinema-next','cinema-reset','cinema-progress','cinema-art','cinema-event'])assert.ok(html.includes('id="'+id+'"'));assert.ok(!((await readFile('motion.js','utf8')).includes('const scenes=[')),'Only one cinema controller');
+const {execFileSync}=await import('node:child_process');for(const file of ['motion.js','cinema.mjs','cinema-art.mjs','content/cinema-scenes.mjs'])execFileSync(process.execPath,['--check',file]);
+console.log('Validated six interactive cinema worlds, four phases each, product links, playback boundaries and module syntax.');
