@@ -118,3 +118,7 @@ The Opportunity section uses the approved 161.4167-second AI CHINGU film uploade
 ## Product film gallery — 2026-12-13
 
 The existing Opportunity film area is replaced by a responsive two-column gallery (one column on mobile), independently playable films, a dedicated top-right fullscreen button on supported browsers, native controls, and canonical product links. Starting with AI CHINGU and the approved SPYDR CEO Enterprise Product Film (225.083 seconds, 10,262,289 bytes, Git blob 7212f7d935004dccc380a84eebfa2003d6917101). SPYDR is rendered only after the exact owner-uploaded MP4 exists at assets/SPYDR_CEO_Enterprise_Product_Film.mp4; missing optional assets are omitted at build, mismatched bytes fail validation. No autoplay; starting one film pauses the other. Future films can be added via content/films.json. No changes outside the Opportunity section except scoped CSS, module, build, checks and documentation. Native fullscreen availability depends on browser support.
+
+### Gallery asset verification — 2026-12-13
+
+Owner uploaded the approved SPYDR CEO film. Its Git blob SHA and byte count match the approved metadata. Both current films are now required build assets; a missing or mismatched file fails validation instead of silently dropping an approved film. Future optional films can still be configured independently. No changes to other homepage sections.

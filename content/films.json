@@ -25,6 +25,6 @@
     "note": "Current capabilities and under-development vision",
     "url": "https://falvorn-spydr-ceo.vercel.app/",
     "cta": "Explore SPYDR CEO",
-    "required": false
+    "required": true
   }
 ]
