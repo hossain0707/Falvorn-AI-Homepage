@@ -415,3 +415,9 @@ nav .nav-ventures:hover,nav .nav-ventures:focus-visible{color:#e4fff3}
 #opportunity .film-fullscreen{color:var(--film-accent);border-color:color-mix(in srgb,var(--film-accent) 65%,#101923)}
 #opportunity .film-fullscreen:hover{background:var(--film-tint);border-color:var(--film-accent)}
 #opportunity .film-fullscreen:focus-visible{outline-color:var(--film-accent)}
+
+/* Film gallery: preserve two-column layout until a third verified film is available. */
+#opportunity .film-tile[data-film="agentverse"]{--film-accent:#d8c3ff;--film-accent-2:#77e6e2;--film-tint:#493369;--film-base:#29203e}
+#opportunity .film-tile[data-film="agentverse"] .film-tagline{color:#a8e9e5}
+#opportunity .film-tile[data-film="agentverse"] .film-fullscreen{border-color:#77e6e299;color:#a8e9e5}
+@media(min-width:1200px){#opportunity .film-gallery-grid:has(>.film-tile:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#opportunity .film-gallery-grid:has(>.film-tile:nth-child(3)) .film-tile{padding:13px}#opportunity .film-gallery-grid:has(>.film-tile:nth-child(3)) .film-tile-body h3{font-size:22px}#opportunity .film-gallery-grid:has(>.film-tile:nth-child(3)) .film-tile-footer{flex-wrap:wrap;align-items:start;gap:9px}#opportunity .film-gallery-grid:has(>.film-tile:nth-child(3)) .film-tile-footer>span{max-width:100%}}

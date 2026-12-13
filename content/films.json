@@ -28,5 +28,20 @@
     "cta": "Explore SPYDR CEO",
     "required": true,
     "tone": "indigo"
+  },
+  {
+    "id": "agentverse",
+    "name": "AgentVerse",
+    "title": "Create. Teach. Work. Grow.",
+    "duration": "03:36",
+    "file": "AgentVerse_Complete_Product_and_Marketplace_Film.mp4",
+    "bytes": 11787020,
+    "sha": "2cbdadc2af318529a7f8913fd73a66fac968dc22",
+    "desc": "Create digital employees, teach knowledge, review work and explore the career, rental and marketplace vision.",
+    "note": "Working public beta · Illustrative commercial roadmap",
+    "url": "https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/",
+    "cta": "Explore AgentVerse",
+    "required": false,
+    "tone": "orchid"
   }
 ]
