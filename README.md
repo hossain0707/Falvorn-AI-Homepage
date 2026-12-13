@@ -130,3 +130,7 @@ Replaces the earlier mutually exclusive playback rule. All gallery films, includ
 ### AgentVerse product and marketplace film — 2026-12-14 KST
 
 Registers the owner-approved 216-second AgentVerse film (11,787,020 bytes, Git blob 2cbdadc2af318529a7f8913fd73a66fac968dc22) at assets/AgentVerse_Complete_Product_and_Marketplace_Film.mp4. The film illustrates the working public beta and future academy, licensing, rental and commercial marketplace vision; financial examples are not active payments or promised returns. The orchid/violet card has turquoise accents and inherits independent muted autoplay, continuous looping, playback controls and fullscreen from the existing gallery. With at least three verified assets, the wide-screen grid uses three columns; two on medium screens and one on phones. Until the owner uploads the exact approved bytes, the optional third film is omitted from builds to avoid a broken player; existing films remain required and unchanged. After upload, mark AgentVerse required and verify staging before production release. No other homepage sections are changed.
+
+### AgentVerse release asset verification — 2026-12-14 KST
+
+Owner uploaded the approved AgentVerse MP4; the Git blob SHA and byte count match the reviewed film. All three approved films are now required assets, and the build rejects missing or mismatched bytes. The same independent muted autoplay, loop and fullscreen controls apply to all films. Existing product films and other homepage sections are unchanged.

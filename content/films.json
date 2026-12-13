@@ -41,7 +41,7 @@
     "note": "Working public beta · Illustrative commercial roadmap",
     "url": "https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/",
     "cta": "Explore AgentVerse",
-    "required": false,
+    "required": true,
     "tone": "orchid"
   }
 ]
