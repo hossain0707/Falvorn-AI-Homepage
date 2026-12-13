@@ -54,12 +54,12 @@
       "Model-backed deliverables in configured workspaces",
       "Workspace activity and execution history"
     ],
-    "status": "Public workspace preview",
+    "status": "Public experience preview",
     "icon": "✳",
-    "demo": "https://falvorn-spydr-ceo.vercel.app/workspace.html",
-    "note": "The hosted SPYDR workspace is a public preview. Model execution, permissions and quotas depend on workspace configuration. Some workflows require sign-in. Production reliability and live fallback testing remain in progress.",
+    "demo": "https://falvorn-spydr-ceo.vercel.app/",
+    "note": "The SPYDR entry page offers a Simulation Showcase and a Real Product Workspace. The simulation uses pre-built scenarios; workspace execution, permissions and quotas depend on configuration, and some workflows require sign-in. Production reliability and live fallback testing remain in progress.",
     "workflow": [
-      "Open the SPYDR workspace",
+      "Choose Simulation Showcase or Real Product Workspace on the SPYDR entry page",
       "Define a strategic goal",
       "Review the plan and approval requirements",
       "Run available specialist tasks within workspace permissions",
