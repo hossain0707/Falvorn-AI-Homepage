@@ -1,0 +1,98 @@
+[
+  {
+    "id": "chingu",
+    "name": "AI CHINGU",
+    "status": "AI companion · Interactive preview",
+    "accent": "mint",
+    "demo": "https://falvorn-chingu.vercel.app",
+    "logo": "/assets/logos/chingu.svg"
+  },
+  {
+    "id": "spydr",
+    "name": "SPYDR CEO",
+    "status": "AI workforce · Workspace preview",
+    "accent": "cyan",
+    "demo": "https://falvorn-spydr-ceo.vercel.app/workspace.html",
+    "logo": "/assets/logos/spydr.svg"
+  },
+  {
+    "id": "agentverse",
+    "name": "AgentVerse",
+    "status": "Digital workforce · Public beta",
+    "accent": "violet",
+    "demo": "https://agentverse-digital-workforce-os.n-h-munna55.workers.dev/workspace.html",
+    "logo": "/assets/logos/agentverse.svg"
+  },
+  {
+    "id": "nexus",
+    "name": "NEXUS-100",
+    "status": "Orchestration · Developer console",
+    "accent": "blue",
+    "demo": "https://hossain0707.github.io/NEXUS-100-Multi-Orchestrator-Agent-OS/",
+    "logo": "/assets/logos/nexus.svg"
+  },
+  {
+    "id": "autorag",
+    "name": "AutoRAG Router",
+    "status": "Retrieval · Interactive lab",
+    "accent": "teal",
+    "demo": "https://autorag-router-demo.vercel.app/",
+    "logo": "/assets/logos/autorag.svg"
+  },
+  {
+    "id": "phishguard",
+    "name": "PhishGuard",
+    "status": "Browser security · Prototype",
+    "accent": "amber",
+    "demo": "https://phishgurd.vercel.app/",
+    "logo": "/assets/logos/phishguard.svg"
+  },
+  {
+    "id": "tablesight",
+    "name": "TableSight AI",
+    "status": "Restaurant intelligence · Prototype",
+    "accent": "mint",
+    "demo": "https://tablesight-ai-restaurant.vercel.app/",
+    "logo": "/assets/logos/tablesight.svg"
+  },
+  {
+    "id": "fashion",
+    "name": "Universal Fashion Size",
+    "status": "AI-assisted fitting · Public app",
+    "accent": "rose",
+    "demo": "https://universal-fasion-size.vercel.app/#live-demo",
+    "logo": "/assets/logos/fashion.svg"
+  },
+  {
+    "id": "admissions",
+    "name": "Falvorn Global Admissions",
+    "status": "University discovery · Research pilot",
+    "accent": "gold",
+    "demo": "https://global-admissions-ai.vercel.app/",
+    "logo": "/assets/logos/admissions.svg"
+  },
+  {
+    "id": "worldops",
+    "name": "Falvorn WorldOps",
+    "status": "Multi-agent world · Simulation",
+    "accent": "violet",
+    "demo": "https://falvorn-worldops-showcase.vercel.app/",
+    "logo": "/assets/logos/worldops.svg"
+  },
+  {
+    "id": "social",
+    "name": "Falvorn Social Copilot",
+    "status": "Content studio · Browser sandbox",
+    "accent": "rose",
+    "demo": "https://falvorn-social-copilot.vercel.app/",
+    "logo": "/assets/logos/social.svg"
+  },
+  {
+    "id": "batteryguard",
+    "name": "BatteryGuard AI",
+    "status": "Battery safety · Interactive simulation",
+    "accent": "amber",
+    "demo": "https://raw.githack.com/hossain0707/ai-battery-safety-demo/77249ecf149ab6835813d403a2cfbb711e27185f/index.html",
+    "logo": "/assets/logos/batteryguard.svg"
+  }
+]
