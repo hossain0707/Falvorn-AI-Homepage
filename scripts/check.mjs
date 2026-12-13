@@ -35,3 +35,19 @@ for(let i=0;i<6;i++)assert.equal(sceneForProgress((i+.5)/6,6),i);assert.equal(sc
 assert.equal((html.match(/data-scene="[0-5]"/g)||[]).length,6);for(const id of ['cinema-play','cinema-next','cinema-reset','cinema-progress','cinema-art','cinema-event'])assert.ok(html.includes('id="'+id+'"'));assert.ok(!((await readFile('motion.js','utf8')).includes('const scenes=[')),'Only one cinema controller');
 const {execFileSync}=await import('node:child_process');for(const file of ['motion.js','cinema.mjs','cinema-art.mjs','content/cinema-scenes.mjs'])execFileSync(process.execPath,['--check',file]);
 console.log('Validated six interactive cinema worlds, four phases each, product links, playback boundaries and module syntax.');
+
+const {filterProducts,counts,renderProductCard,renderDirectory,directoryIdentity}=await import('../catalog-ui.mjs');
+const directory=filterProducts(products);
+assert.equal(directory.length,14);assert.deepEqual(counts(products),{total:14,public:7});
+assert.equal(filterProducts(products,'All','',true).length,7);
+assert.equal(filterProducts(products,'Private AI').length,4);
+assert.deepEqual(filterProducts(products,'All','AI CHINGU').map(p=>p.id),['chingu']);
+assert.equal(filterProducts(products,'All','__no_match__').length,0);
+assert.equal(new Set(directory.map(p=>directoryIdentity(p.id).logo)).size,14);
+for(const p of directory){const m=directoryIdentity(p.id);assert.ok(m.summary&&m.discipline);const svg=await readFile('.'+m.logo,'utf8');assert.ok(svg.startsWith('<svg ')&&svg.includes('</svg>'));const card=renderProductCard(p);assert.ok(card.includes('data-catalog-id="'+p.id+'"')&&card.includes('href="/products/'+p.id+'"')&&card.includes('data-product="'+p.id+'"'));if(p.demo.startsWith('https://'))assert.ok(card.includes('href="'+p.demo+'"')&&card.includes('noopener noreferrer'));else assert.ok(card.includes('Explore preview')&&!card.includes('Launch demo'));assert.ok(!card.includes('github.com/'))}
+assert.equal((renderDirectory(directory).match(/class="directory-card"/g)||[]).length,14);
+assert.ok(html.includes('id="public-demos-only"')&&html.includes('id="directory-result-count"')&&html.includes('src="/app.js" type="module"'));
+assert.ok(app.includes("from './catalog-ui.mjs'")&&builder.includes("from '../catalog-ui.mjs'"));
+execFileSync(process.execPath,['--check','catalog-ui.mjs']);
+execFileSync(process.execPath,['--input-type=module','--check'],{input:app});
+console.log('Validated professional product directory: 14 core identities, 7 public demo links, local previews, search and category filtering, shared renderer and module syntax.');
